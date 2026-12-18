@@ -1,0 +1,20 @@
+# robots.txt for Desire Mapira (Dizzar) & Filiru Paints
+# https://dizzar-mw.github.io/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://dizzar-mw.github.io/sitemap.xml
+Host: dizzar-mw.github.io
